@@ -1,0 +1,5 @@
+{
+  "name": "AI漫画创作",
+  "description": "一款由AI驱动的应用，可通过场景描述生成漫画分镜。添加具有独特故事和艺术风格的分镜，创作属于您自己的一页漫画。",
+  "requestFramePermissions": []
+}
